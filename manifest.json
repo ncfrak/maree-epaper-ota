@@ -1,0 +1,6 @@
+{
+  "firmware": {
+    "version": 2,
+    "url": "https://github.com/ncfrak/maree-epaper-ota/releases/download/v2/firmware.bin"
+  }
+}
